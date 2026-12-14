@@ -1,0 +1,11 @@
+email_id,subject,body,label
+EM01,Urgent: Claim your $1000 cash prize now,Congratulations you won a free lottery click here to claim cash,Spam
+EM02,Project meeting notes and next steps,Please review the attached project schedule for Monday discussion,Ham
+EM03,WINNER! Guaranteed luxury vacation package,Exclusive offer free hotel booking and cruise winner call now,Spam
+EM04,Updated semester lecture timetable,The revised physics lab timetable has been posted on the student portal,Ham
+EM05,Immediate account verification required,Your account has been suspended click link to verify password now,Spam
+EM06,Team lunch this Friday afternoon,Let us know your dietary preferences for the department lunch gathering,Ham
+EM07,Risk-free crypto investment returns guaranteed,Multiply your bitcoin in 24 hours 100 percent guaranteed profit,Spam
+EM08,Library book renewal notice,Your borrowed textbook Computer Networks is due for return next Thursday,Ham
+EM09,You have inherited 5 million dollars,Confidential transfer of estate funds send bank details immediately,Spam
+EM10,Antigravity project repository submission,Please push your week 10 assignments to the git branch by midnight,Ham
